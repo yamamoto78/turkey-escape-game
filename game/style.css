@@ -1,0 +1,30 @@
+/* Turkey Trot — page shell: autumn backdrop, centred canvas, nothing else. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: #2e1c0e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#stage {
+  width: min(100vw, calc(100vh * 16 / 9));
+  padding: 8px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #ffd9a0;
+  touch-action: none;
+  cursor: pointer;
+}
+#help {
+  margin: 8px 0 0;
+  text-align: center;
+  color: #ffe9a0;
+  font-size: 14px;
+}
